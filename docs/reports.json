@@ -259,5 +259,14 @@
     "iteration_name": "Iteration 95",
     "start_date": "2026-11-30",
     "end_date": "2026-12-14T00:00:00"
+  },
+  {
+    "date": "2026-12-27T06:52:10.305150-05:00",
+    "title": "Report for WeMoAD-umich - Iteration 96",
+    "path": "2026-12-27_06-52-AM_wemoad-umich_iteration-96.html",
+    "org_name": "WeMoAD-umich",
+    "iteration_name": "Iteration 96",
+    "start_date": "2026-12-14",
+    "end_date": "2026-12-28T00:00:00"
   }
 ]
